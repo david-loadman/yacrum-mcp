@@ -1,5 +1,7 @@
 # yacrum-mcp
 
+Yacrum is a CRM for small teams selling technical products and professional services: https://www.yacrum.com
+
 > ⛔ **Retired.** Yacrum now hosts its MCP server, so there is nothing to install. **0.8.0 is the last release**
 > of this package, and it is deprecated on npm. Existing installs keep working, frozen as they are, and print
 > where to go instead each time they start.
